@@ -2,4 +2,4 @@
 
 Trang tĩnh, kết nối deployment **TEST** (Sheet THỬ, học sinh giả). Không phải hệ thống vận hành.
 
-Ứng dụng: `/student/`, `/parent/`, `/teacher/`, `/director/`, `/admin/`. Phiên bản: core-0.2.1.
+Mỗi người dùng mở link riêng của ứng dụng mình. Phiên bản: core-0.2.1.
