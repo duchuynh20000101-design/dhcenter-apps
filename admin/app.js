@@ -20,7 +20,7 @@
   }
   function baoMat() { D.shell('Bảo mật', '<div class="card"><h2>Cảnh báo kỹ thuật & bảo mật</h2><ul class="list"><li><span>Đăng nhập sai nhiều lần (TEST)</span><span class="badge">Khoá 15 phút sau 5 lần – chỉ bản TEST</span></li><li><span>Kiểm quyền theo ứng dụng</span><span class="badge ok">Bật ở máy chủ</span></li><li><span>Gửi thông báo từ máy chủ</span><span class="badge warn">Chưa kích hoạt (W-01)</span></li></ul><p class="small mut">Nhật ký bảo mật chi tiết sẽ có khi vai quản trị riêng được duyệt.</p></div>'); }
   D.start({
-    app: 'admin', ten: 'DH ADMIN', vaiTen: 'Quản trị hệ thống', moTa: 'Giám sát kỹ thuật và an toàn hệ thống', ver: 'admin-0.2.0', vai: ['thay'],
+    app: 'admin', ten: 'DH ADMIN', vaiTen: 'Quản trị hệ thống', moTa: 'Giám sát kỹ thuật và an toàn hệ thống', ver: 'admin-0.2.1', vai: ['thay'],
     nav: [['#/', '🖥️', 'Hệ thống'], ['#/bao-mat', '🛡️', 'Bảo mật'], ['#/thong-bao', '🔔', 'Thông báo'], ['#/cai-dat', '⚙️', 'Cài đặt']],
     loaiTB: ['Cảnh báo kỹ thuật (máy chủ lỗi, hết hạn mức)', 'Cảnh báo bảo mật (đăng nhập bất thường)'],
     routes: { '#/': tinhTrang, '#/bao-mat': baoMat },

@@ -25,14 +25,14 @@
   function shell(title, body) {
     var h = location.hash || '#/';
     var items = A.nav.map(function (n) { return '<a href="' + n[0] + '" class="' + (h === n[0] ? 'on' : '') + '"><span class="ic">' + n[1] + '</span><span>' + n[2] + '</span></a>'; }).join('');
-    $app.innerHTML = '<div class="shell"><aside class="side"><div class="brand"><img src="icons/icon-192.png" alt=""><div><b>' + esc(A.ten) + '</b><small>DH CENTER · ANH GIÁO ĐỨC</small></div></div>' +
+    $app.innerHTML = '<div class="shell"><aside class="side"><div class="brand"><img src="core/logo-dh.svg" alt="DH CENTER"><div><b>' + esc(A.ten) + '</b><small>DH CENTER · ANH GIÁO ĐỨC</small></div></div>' +
       '<nav class="nav">' + items + '</nav><div class="who">' + esc(A.vaiTen) + '<br><b>' + esc(S.ten || '') + '</b><br><a href="#/thoat">Thoát</a></div></aside>' +
-      '<main class="main"><div class="top"><h1>' + esc(title) + '</h1><span class="sync" id="sync"></span></div>' + body + '</main>' +
+      '<main class="main"><div class="top"><h1><img class="tlogo" src="core/logo-dh.svg" alt="">' + esc(title) + '</h1><span class="sync" id="sync"></span></div>' + body + '</main>' +
       '<nav class="bnav">' + items + '<a href="#/thoat"><span class="ic">🚪</span><span>Thoát</span></a></nav></div>';
   }
   function loginPage(formHtml) {
     clearInterval(timer);
-    $app.innerHTML = '<div class="login"><div class="logo"><img src="icons/icon-192.png" alt=""><h1>' + esc(A.ten) + '</h1><p>' + esc(A.moTa) + '</p></div><div class="card" id="frm">' + formHtml + '</div>' +
+    $app.innerHTML = '<div class="login"><div class="logo"><img src="core/logo-dh.svg" alt="DH CENTER"><h1>' + esc(A.ten) + '</h1><p>' + esc(A.moTa) + '</p></div><div class="card" id="frm">' + formHtml + '</div>' +
       '<p class="small mut" style="text-align:center"><a href="#/huong-dan-cai">Cài ' + esc(A.ten) + ' lên điện thoại</a></p><p class="eco">Thuộc hệ sinh thái DH CENTER · ' + esc(A.ver) + '</p></div>';
   }
   function synced() { var e = document.getElementById('sync'); if (e) e.textContent = 'Cập nhật lúc ' + new Date().toLocaleTimeString('vi-VN', { hour12: false }); }
@@ -100,7 +100,7 @@
       '<h3 style="font-size:15px">iPhone / iPad (Safari)</h3><ol class="steps"><li>Mở link bằng <b>Safari</b> (không mở trong Zalo/Facebook).</li><li>Bấm <b>Chia sẻ</b> → <b>Thêm vào MH chính</b> → <b>Thêm</b>.</li></ol>' +
       '<h3 style="font-size:15px">Máy tính (Chrome / Edge)</h3><ol class="steps"><li>Bấm biểu tượng <b>Cài đặt</b> ở cuối thanh địa chỉ.</li></ol></div>';
     if (trongApp) shell('Cài đặt', body + '<div class="card"><h2>Phiên làm việc</h2><p class="small">Đăng nhập của ' + esc(A.ten) + ' riêng với các ứng dụng DH CENTER khác. Đóng ứng dụng sẽ phải đăng nhập lại' + (A.giuLink ? '; link phụ huynh được nhớ trên máy này' : '') + '.</p><a class="btn sec" href="#/thoat">Thoát</a>' + (A.giuLink ? ' <button class="btn ghost" id="quen">Quên link trên máy này</button>' : '') + '</div>');
-    else $app.innerHTML = '<div class="login"><div class="logo"><img src="icons/icon-192.png" alt=""><h1>' + esc(A.ten) + '</h1></div>' + body + '<a class="btn sec" href="#/">← Về đăng nhập</a></div>';
+    else $app.innerHTML = '<div class="login"><div class="logo"><img src="core/logo-dh.svg" alt="DH CENTER"><h1>' + esc(A.ten) + '</h1></div>' + body + '<a class="btn sec" href="#/">← Về đăng nhập</a></div>';
     var c = document.getElementById('cai'); if (c) c.onclick = function () { promptCai.prompt(); promptCai.userChoice.then(function () { promptCai = null; viewCai(trongApp); }); };
     var q = document.getElementById('quen'); if (q) q.onclick = function () { localStorage.removeItem(A.giuLink); toast('Đã quên link trên máy này'); location.hash = '#/thoat'; };
   }

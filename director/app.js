@@ -21,7 +21,7 @@
   }
   function baoCao() { D.shell('Báo cáo', '<div class="card"><h2>Báo cáo trung tâm</h2><p class="mut">Học phí, doanh thu, báo cáo tuần/tháng sẽ đưa vào DH DIRECTOR ở giai đoạn sau (không đổi nghiệp vụ học phí hiện tại). Hiện xem ở cổng thầy trên web.</p></div>'); }
   D.start({
-    app: 'director', ten: 'DH DIRECTOR', vaiTen: 'Chủ trung tâm', moTa: 'Điều hành trung tâm DH CENTER', ver: 'director-0.2.0', vai: ['thay'],
+    app: 'director', ten: 'DH DIRECTOR', vaiTen: 'Chủ trung tâm', moTa: 'Điều hành trung tâm DH CENTER', ver: 'director-0.2.1', vai: ['thay'],
     nav: [['#/', '📊', 'Tổng quan'], ['#/xac-nhan', '✔️', 'Xác nhận'], ['#/bao-cao', '📈', 'Báo cáo'], ['#/thong-bao', '🔔', 'Thông báo'], ['#/cai-dat', '⚙️', 'Cài đặt']],
     loaiTB: ['Học sinh chờ thầy xác nhận vào lớp', 'Báo cáo cuối ngày', 'Cảnh báo vận hành trung tâm'],
     routes: { '#/': function (im) { tongQuan(im, false); }, '#/xac-nhan': function (im) { tongQuan(im, true); }, '#/bao-cao': baoCao },

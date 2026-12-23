@@ -6,7 +6,7 @@
   var TEST_GAS = 'https://script.google.com/macros/s/AKfycbwk8nKv_CtOVRjSmtvFhUTkY-pn16pLOxuPnuWtXn5Bee88TmsrmHE6hAk8RsQws68l/exec';
   var gia = local && q.get('may') !== 'gas';
   window.DHC_CFG = {
-    core: 'core-0.2.0',
+    core: 'core-0.2.1',
     moiTruong: gia ? 'GIẢ LẬP (máy này)' : 'TEST (Sheet THỬ)',
     api: gia ? 'http://localhost:4890/exec' : TEST_GAS,
     /* Khoá công khai VAPID: CHƯA KÍCH HOẠT (W-01 chờ duyệt). Rỗng = nút "Bật thông báo" bị khoá. */

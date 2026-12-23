@@ -24,7 +24,7 @@
     D.shell('Liên hệ trung tâm', '<div class="card"><h2>DH CENTER · ANH GIÁO ĐỨC</h2><p class="mut">Mọi thắc mắc về việc học của con, quý phụ huynh liên hệ trực tiếp thầy qua kênh trung tâm đã thông báo.</p><p class="small mut">Học phí và tin nhắn hai chiều sẽ có ở giai đoạn sau, sau khi được duyệt.</p></div>');
   }
   D.start({
-    app: 'parent', ten: 'DH PARENT', vaiTen: 'Phụ huynh', moTa: 'Theo dõi việc học của con tại DH CENTER', ver: 'parent-0.2.0', vai: ['ph'], giuLink: K,
+    app: 'parent', ten: 'DH PARENT', vaiTen: 'Phụ huynh', moTa: 'Theo dõi việc học của con tại DH CENTER', ver: 'parent-0.2.1', vai: ['ph'], giuLink: K,
     nav: [['#/', '🏠', 'Con hôm nay'], ['#/lich-su', '📚', 'Báo bài'], ['#/lien-he', '💬', 'Liên hệ'], ['#/thong-bao', '🔔', 'Thông báo'], ['#/cai-dat', '⚙️', 'Cài đặt']],
     loaiTB: ['Chuyên cần (con vào lớp / về)', 'Tiến độ bài tập của con', 'Thông báo của trung tâm về con'],
     routes: { '#/': home, '#/lich-su': lichSu, '#/lien-he': lienHe },

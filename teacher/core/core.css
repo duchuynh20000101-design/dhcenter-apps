@@ -5,7 +5,7 @@
 #testBar b{color:#fff}#offBar{background:#fff3cd;color:#7a5a00;padding:8px 12px;font-size:13px;text-align:center}#updBar{background:var(--tint);padding:8px 12px;text-align:center;font-size:14px}
 .shell{display:grid;grid-template-columns:248px 1fr;min-height:calc(100vh - 26px)}
 .side{background:var(--side);color:rgba(255,255,255,.82);padding:14px 10px;position:sticky;top:26px;height:calc(100vh - 26px);display:flex;flex-direction:column;gap:4px}
-.brand{display:flex;align-items:center;gap:10px;padding:4px 8px 14px}.brand img{width:40px;height:40px;border-radius:11px}.brand b{color:#fff;display:block;font-size:16px;letter-spacing:.02em}.brand small{color:var(--accent);font-weight:600;font-size:11px;letter-spacing:.06em}
+.brand{display:flex;align-items:center;gap:10px;padding:4px 8px 14px}.brand img{width:38px;height:43px;flex:none}.brand b{color:#fff;display:block;font-size:16px;letter-spacing:.02em}.brand small{color:var(--accent);font-weight:600;font-size:11px;letter-spacing:.06em}
 .nav a{display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.85);text-decoration:none;padding:10px 12px;border-radius:10px;font-weight:500}.nav a.on,.nav a:hover{background:rgba(255,255,255,.14);color:#fff}
 .side .who{margin-top:auto;font-size:13px;padding:10px;border-top:1px solid rgba(255,255,255,.18)}.side .who a{color:#ffd9a0}
 .main{padding:18px 22px 40px;min-width:0}.top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}.top h1{font-size:20px;margin:0}.sync{font-size:12px;color:var(--mut)}
@@ -17,7 +17,7 @@
 .btn{appearance:none;border:0;background:var(--brand);color:#fff;font:inherit;font-weight:600;padding:11px 16px;border-radius:10px;cursor:pointer;min-height:44px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}.btn:disabled{opacity:.5;cursor:default}
 .btn.sec{background:var(--tint);color:var(--brand)}.btn.ok{background:var(--ok)}.btn.sm{padding:6px 12px;min-height:34px;font-size:13px}.btn.block{width:100%}.btn.ghost{background:transparent;color:var(--brand);border:1px solid var(--line)}
 label{display:block;font-size:13px;color:var(--mut);margin:10px 0 4px}input,select{width:100%;font:inherit;padding:11px 12px;border:1px solid #c9d5da;border-radius:10px;min-height:44px;background:#fff}
-.login{max-width:440px;margin:0 auto;padding:28px 16px 40px}.login .logo{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;margin:18px 0 20px}.login .logo img{width:84px;height:84px;border-radius:22px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.login{max-width:440px;margin:0 auto;padding:28px 16px 40px}.login .logo{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;margin:18px 0 20px}.login .logo img{width:84px;height:95px}
 .login .logo h1{margin:4px 0 0;font-size:26px;color:var(--brand);letter-spacing:.02em}.login .logo p{margin:0;color:var(--mut);font-size:14px}.login .card{padding:22px}
 .list{list-style:none;margin:0;padding:0}.list li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 4px;border-bottom:1px solid var(--line)}.list li:last-child{border-bottom:0}
 .badge{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;background:#eef2f4;color:var(--mut)}.badge.ok{background:#e3f3ea;color:var(--ok)}.badge.warn{background:#fdf1dc;color:var(--warn)}.badge.bad{background:#fbe5e3;color:var(--bad)}.badge.info{background:#e5eef9;color:var(--info)}
@@ -36,3 +36,6 @@ code{background:#eef2f4;padding:1px 5px;border-radius:5px;font-size:12px;word-br
   .bnav a{flex:1;text-align:center;text-decoration:none;color:var(--mut);font-size:11px;padding:6px 2px;min-height:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border-radius:10px}.bnav a.on{color:var(--brand);font-weight:700;background:var(--tint)}.bnav .ic{font-size:20px;line-height:1}
   .list li{flex-wrap:wrap}.list li .btn{width:100%}
 }
+/* Logo cạnh tiêu đề trên điện thoại – như giao diện cũ (máy tính: logo ở thanh bên) */
+.top h1{display:flex;align-items:center;gap:8px}.tlogo{width:28px;height:32px;flex:none;display:none}
+@media (max-width:899px){.tlogo{display:block}}

@@ -20,7 +20,7 @@
     D.shell('Kết quả học tập', '<div class="card"><h2>Bài luyện tập & kết quả</h2><p class="mut">Khu luyện đề (Toán 10, 11, 12, KHTN 7, 9) đang dùng trên trang học tập của trung tâm. Sẽ đưa vào DH STUDENT ở giai đoạn sau, cùng tài khoản này.</p></div>');
   }
   D.start({
-    app: 'student', ten: 'DH STUDENT', vaiTen: 'Học sinh', moTa: 'Ứng dụng học tập dành cho học sinh', ver: 'student-0.2.0', vai: ['hs'],
+    app: 'student', ten: 'DH STUDENT', vaiTen: 'Học sinh', moTa: 'Ứng dụng học tập dành cho học sinh', ver: 'student-0.2.1', vai: ['hs'],
     nav: [['#/', '🏠', 'Hôm nay'], ['#/lich-su', '📚', 'Báo bài'], ['#/ket-qua', '🏆', 'Kết quả'], ['#/thong-bao', '🔔', 'Thông báo'], ['#/cai-dat', '⚙️', 'Cài đặt']],
     loaiTB: ['Bài tập / báo bài mới', 'Lịch học thay đổi', 'Kết quả bài luyện tập'],
     routes: { '#/': home, '#/lich-su': lichSu, '#/ket-qua': ketQua },

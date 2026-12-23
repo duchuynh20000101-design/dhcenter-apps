@@ -18,7 +18,7 @@
   }
   function lich() { D.shell('Lịch dạy', '<div class="card"><h2>Lịch dạy & công việc</h2><p class="mut">Lịch dạy, bài cần chấm và việc được giao sẽ đưa vào DH TEACHER ở giai đoạn sau. Hiện xem ở cổng trợ giảng trên web.</p></div>'); }
   D.start({
-    app: 'teacher', ten: 'DH TEACHER', vaiTen: 'Giáo viên / Trợ giảng', moTa: 'Điểm danh và theo dõi lớp', ver: 'teacher-0.2.0', vai: ['tg'],
+    app: 'teacher', ten: 'DH TEACHER', vaiTen: 'Giáo viên / Trợ giảng', moTa: 'Điểm danh và theo dõi lớp', ver: 'teacher-0.2.1', vai: ['tg'],
     nav: [['#/', '✅', 'Điểm danh'], ['#/lich', '🗓️', 'Lịch dạy'], ['#/thong-bao', '🔔', 'Thông báo'], ['#/cai-dat', '⚙️', 'Cài đặt']],
     loaiTB: ['Lịch dạy thay đổi', 'Bài cần chấm', 'Công việc được giao'],
     routes: { '#/': diemDanh, '#/lich': lich },
