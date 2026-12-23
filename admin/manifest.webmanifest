@@ -1,0 +1,33 @@
+{
+ "name": "DH ADMIN – DH CENTER (thử nghiệm)",
+ "short_name": "DH ADMIN",
+ "description": "Giám sát kỹ thuật và an toàn hệ thống DH CENTER",
+ "lang": "vi",
+ "id": "./?app=admin",
+ "start_url": "./?nguon=app",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#F4F7F8",
+ "theme_color": "#334155",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "name": "DH TEACHER – DH CENTER (thử nghiệm)",
+ "short_name": "DH TEACHER",
+ "description": "Điểm danh và theo dõi lớp dành cho giáo viên, trợ giảng",
+ "lang": "vi",
+ "id": "./?app=teacher",
+ "start_url": "./?nguon=app",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#F4F7F8",
+ "theme_color": "#6D28D9",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

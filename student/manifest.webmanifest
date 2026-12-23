@@ -1,0 +1,33 @@
+{
+ "name": "DH STUDENT – DH CENTER (thử nghiệm)",
+ "short_name": "DH STUDENT",
+ "description": "Ứng dụng học tập dành cho học sinh DH CENTER",
+ "lang": "vi",
+ "id": "./?app=student",
+ "start_url": "./?nguon=app",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#F4F7F8",
+ "theme_color": "#1D4ED8",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

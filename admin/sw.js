@@ -1,0 +1,3 @@
+/* DH ADMIN – service worker (phạm vi: chỉ thư mục ứng dụng này). Sinh bởi tools/pwa_tao_apps.js */
+importScripts('core/sw-core.js');
+DHC_SW({"app":"admin","ver":"admin-0.2.0","ten":"DH ADMIN","tbMacDinh":"Có cảnh báo kỹ thuật mới – mở DH ADMIN để xem.","shell":["./","./index.html","./app.js","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/apple-180.png","./core/core.css","./core/core.js","./core/config.js"]});
